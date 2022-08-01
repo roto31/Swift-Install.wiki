@@ -27,4 +27,10 @@ chmod 755 /Library/Application\ Support/Dialog/Swift-Install.sh
 <img width="1501" alt="Screen Shot 2022-07-31 at 11 28 49 PM" src="https://user-images.githubusercontent.com/47955141/182066493-32730d04-4efb-4fd0-b3af-d597c1566b33.png">
 
 
- 
+
+4. Download Swift-Install .pkg file [here](https://github.com/roto31/Swift-Install/releases/download/Latest/Swift-Install.pkg) and upload to JumpCloud via the Software Management function under Device Mangagement. 
+
+
+<img width="1498" alt="Screen Shot 2022-08-01 at 12 20 16 AM" src="https://user-images.githubusercontent.com/47955141/182071910-ad0b9f27-5dfc-43b7-b924-d46050a561e2.png">
+
+
