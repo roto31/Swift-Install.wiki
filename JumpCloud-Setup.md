@@ -8,7 +8,9 @@
 
 2. Scope accordingly
 
-3. Add new Command from JumpCloud Commands Menu to add Swift-Install.sh script to "/Library/Application Support/Dialog"
+3. Add new Command from JumpCloud Commands Menu to add Swift-Install.sh script to "/Users"
+
+*Note: For my purposes I did this as an install from my GitHub for ease of use. I would recommend forking my GitHub. Then making the script edits there. Then using the below script format. Alternatively you can also add the script as a file and specify an installation path. 
 
 **Script to add to Command section**:
 
