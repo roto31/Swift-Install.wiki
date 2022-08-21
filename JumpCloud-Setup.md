@@ -16,14 +16,14 @@
 
 #Download Swift-Install
 
-sudo curl -o /usr/local/lib/Swift-Install.sh "https://raw.githubusercontent.com/roto31/Swift-Install/main/Swift-Install.sh"
+sudo curl -o /Users/Swift-Install.sh "https://raw.githubusercontent.com/roto31/Swift-Install/main/Swift-Install.sh"
 
 #Make Swift-Install Executable
 
-chmod 755 /usr/local/lib/Swift-Install.sh/Swift-Install.sh
+sudo chmod 755 /Users/Swift-Install.sh
 
 
-<img width="1527" alt="Screen Shot 2022-08-21 at 5 22 08 PM" src="https://user-images.githubusercontent.com/47955141/185811456-2614c3c4-f34a-445f-b8e7-c3af2fdb933e.png">
+<img width="1525" alt="Screen Shot 2022-08-21 at 6 23 16 PM" src="https://user-images.githubusercontent.com/47955141/185813336-288a5667-5b24-4199-8f02-9585f4c1dc8e.png">
 
 
 
