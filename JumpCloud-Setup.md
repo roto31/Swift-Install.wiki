@@ -23,8 +23,9 @@ sudo curl -o /usr/local/lib/Swift-Install.sh "https://raw.githubusercontent.com/
 chmod 755 /usr/local/lib/Swift-Install.sh/Swift-Install.sh
 
 
+<img width="1527" alt="Screen Shot 2022-08-21 at 5 22 08 PM" src="https://user-images.githubusercontent.com/47955141/185811456-2614c3c4-f34a-445f-b8e7-c3af2fdb933e.png">
 
-<img width="1501" alt="Screen Shot 2022-07-31 at 11 28 49 PM" src="https://user-images.githubusercontent.com/47955141/182066493-32730d04-4efb-4fd0-b3af-d597c1566b33.png">
+
 
 
 
