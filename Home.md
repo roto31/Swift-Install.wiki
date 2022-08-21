@@ -1,6 +1,8 @@
 # **Welcome to the Swift-Install Wiki!**
 
-<img width="824" alt="Screen Shot 2022-07-31 at 8 45 01 PM" src="https://user-images.githubusercontent.com/47955141/182052955-3bce03a2-5d76-4f74-9796-d3c28fba28f6.png">
+<img width="619" alt="Screen Shot 2022-08-21 at 5 15 25 PM" src="https://user-images.githubusercontent.com/47955141/185811332-4717ebe6-9c33-47fd-8098-270cd2a428a3.png">
+
+
 
 ## Overview
 
