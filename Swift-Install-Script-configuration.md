@@ -4,7 +4,7 @@ The configuration of the Swift-Install script is simply adding the applications 
 
 
 **Script Snippet**
-
+````
 #Variables
 dialogApp="/usr/local/bin/dialog"
 title="Select Your Application"
@@ -12,7 +12,7 @@ message="The below applications are available to install for your computer. Plea
 icon="/System/Applications/App Store.app/Contents/Resources/AppIcon.icns"
 selecttitle="Available Applications"
 selectvalues="Firefox Pkg,Atom,Brave,Keka,Microsoft Edge,Opera,Google Chrome Pkg,Slack, Universal Type Client"
-
+````
 **How it appears in the script with your preferred text editor**
 
 <img width="1028" alt="Screen Shot 2022-08-21 at 5 28 17 PM" src="https://user-images.githubusercontent.com/47955141/185811669-93e8f355-b51f-4825-9848-0c3cfb9b8ae9.png">
@@ -25,4 +25,10 @@ selectvalues="Firefox Pkg,Atom,Brave,Keka,Microsoft Edge,Opera,Google Chrome Pkg
 <img width="622" alt="Screen Shot 2022-08-21 at 5 15 38 PM" src="https://user-images.githubusercontent.com/47955141/185811718-c210731b-7fd9-4f57-bf74-8122bd1e9ab8.png">
 
 
- 
+ ## Quick Video of it installing Keka
+
+
+
+![](https://user-images.githubusercontent.com/47955141/185843893-2affdf19-3e2a-4f1b-a3e6-b0b2ba5802c9.mp4)
+
+
