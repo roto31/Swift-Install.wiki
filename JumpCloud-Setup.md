@@ -10,7 +10,7 @@
 
 3. Add new Command from JumpCloud Commands Menu to add Swift-Install.sh script to "/Users"
 
-*Note: For my purposes I did this as an install from my GitHub for ease of use. I would recommend forking my GitHub. Then making the script edits there. Then using the below script format. Alternatively you can also add the script as a file and specify an installation path. 
+*Note: For my purposes I did this as an install from my GitHub for ease of use. I would recommend forking my GitHub, then making the script edits there and then use the below script format. Alternatively you can also copy and paste the RAW script into your favorite text editor. Add the script as a file and specify an installation path at the bottom of the same page where it shows "Upload File" (shown in screenshot below).
 
 **Script to add to Command section**:
 
@@ -26,6 +26,8 @@ sudo chmod 755 /Users/Swift-Install.sh
 
 
 <img width="1525" alt="Screen Shot 2022-08-21 at 6 23 16 PM" src="https://user-images.githubusercontent.com/47955141/185813336-288a5667-5b24-4199-8f02-9585f4c1dc8e.png">
+
+<img width="1192" alt="Screen Shot 2022-08-22 at 12 53 35 AM" src="https://user-images.githubusercontent.com/47955141/185842131-57e5bc02-5dde-41c5-a30e-5edbff2dadb8.png">
 
 
 
