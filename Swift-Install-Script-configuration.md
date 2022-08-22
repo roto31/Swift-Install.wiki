@@ -25,10 +25,6 @@ selectvalues="Firefox Pkg,Atom,Brave,Keka,Microsoft Edge,Opera,Google Chrome Pkg
 <img width="622" alt="Screen Shot 2022-08-21 at 5 15 38 PM" src="https://user-images.githubusercontent.com/47955141/185811718-c210731b-7fd9-4f57-bf74-8122bd1e9ab8.png">
 
 
- ## Quick Video of it installing Keka
 
-
-
-![](https://user-images.githubusercontent.com/47955141/185843893-2affdf19-3e2a-4f1b-a3e6-b0b2ba5802c9.mp4)
 
 
