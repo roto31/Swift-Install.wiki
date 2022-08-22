@@ -25,6 +25,9 @@ selectvalues="Firefox Pkg,Atom,Brave,Keka,Microsoft Edge,Opera,Google Chrome Pkg
 <img width="622" alt="Screen Shot 2022-08-21 at 5 15 38 PM" src="https://user-images.githubusercontent.com/47955141/185811718-c210731b-7fd9-4f57-bf74-8122bd1e9ab8.png">
 
 
+## Installing Keka via Swift Install
+[![Keka Install](https://i9.ytimg.com/vi/-GL3XIbYG6Y/mq2.jpg?sqp=CLCtjJgG&rs=AOn4CLCWjmJqyM6L-GDN1pcs-_1hOTnn4g)](https://www.youtube.com/watch?v=-GL3XIbYG6Y)
+
 
 
 
